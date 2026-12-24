@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "dates"
+git = "https://github.com/carenaudo/freki-dates.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "1d6c935d02374c7c44c11a84a2bd80714e204bf8"
+hash = "sha256:59720526395b0f412844c6f655ae2f9561bb178b69b62b1d1529946585047ebd"
+signature = "c0eaf6a87e71bcd908e6cc761a311b8825f7ee76007a79d80387adfccfa275abcc4433e9a42a194c149e936f64581f2d63cad21065a7f53faf1043e911846401"
