@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "stats"
+git = "https://github.com/carenaudo/freki-stats.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "e1582126bad8cf6a7db882e4291fffeda6d721b1"
+hash = "sha256:7202743dfec534d1a3302ec91bba6334d299039e7bd6173adb8fc35264651bd3"
+signature = "de24c0bf89880657709c8d80290bed3d822e1ad61ba20c57b160ea506ea829df4665ea6c06d6d36eb2580419cd23694b743e452f20d2add710ff63cf8fbb280b"
