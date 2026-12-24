@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "json"
+git = "https://github.com/carenaudo/freki-json.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "c4ed706c1867e3f75dcf5fd0e1b1c4388975452a"
+hash = "sha256:736bc9320ca6a1ad5a393cf10e6b9da37746d13697b9305c0d89e98ef8d550a2"
+signature = "9b0f808c7abcb9df0242747985a48838b5bced50220d79849960ae94c3c694ddcd384dd98c81d954e8933b7fd13654229ebf618c7012f7367d3c02a0f5394006"
