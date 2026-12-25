@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "url"
+git = "https://github.com/carenaudo/freki-url.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "c94a9abc0db810a0ff2ed8391996c2fcd9b413ab"
+hash = "sha256:8cfa5d1a8e08b8f22c362857a9e9e51fa9a4191941d540403fd7ccfe6a0d85a1"
+signature = "3d8b411c3b9a7d0d322dac752f758809f9de7bb59d6b08aad6c22249fe9b39c45520dd429a72705b23051efec344545af48378f33c73d98b021947294e3d3100"
