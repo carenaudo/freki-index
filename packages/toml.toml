@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "toml"
+git = "https://github.com/carenaudo/freki-toml.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "0c9cf8e834e445be7820106124c2802ce46df530"
+hash = "sha256:474bf0a5b995306391eb19845d2a9190a29206065c19dfd8b21fada0413ff414"
+signature = "9f1edfad320525d992badea4da97f794dbcb0b74c6587c2df2a7a9cda6a1abafca23032f1ad631794b0849b3eea07a87c55a8b369a216250125dcbdeca59a804"
