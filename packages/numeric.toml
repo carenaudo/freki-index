@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "numeric"
+git = "https://github.com/carenaudo/freki-numeric.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "22e836dd0fe74c6334ae2643cd9fccf5d0afae71"
+hash = "sha256:02469478580d2d28492e463324cd94e198a6f595d1107eda96c6397aa4ed4e05"
+signature = "0db42c167f3d1bfacd97884875a0b8bff8223322550d3649a2ea6b5b6a992e132cc9d450f9c7483863ac24e211abe366db6ad1aac47b1bc2770d21c900425403"
