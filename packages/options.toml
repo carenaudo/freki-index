@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "options"
+git = "https://github.com/carenaudo/freki-options.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "4ef07484957441c2e3885d375e5ca79af4298c1e"
+hash = "sha256:92d6ddd5a700d12772af7392c4b43aa1c2849088a18f38a4d806e0bce32c6241"
+signature = "330bb8106f2a75435caa79a67d256593fdeef1bfd0a256d06bfcdb68e9ac69538902ec730229e7af9be0b0454d9d8a9102aac631e49db2109179bad07690800c"
