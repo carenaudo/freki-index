@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "linalg"
+git = "https://github.com/carenaudo/freki-linalg.git"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "a750c7fbafe6521aea4c7ab769e1fe9d75be0230"
+hash = "sha256:280e5d0acc4524804c1f3b9811e64291ab66e45ecff35d64786b7ce22f5e724d"
+signature = "45358c165490d2cdff5eb32c4da5328b1dac04cf979efa0760a0649a02fff4ec6c48b374366078eeb7a7dd28243edb8ae1f7561685ecdc98861a5d528b558c03"
