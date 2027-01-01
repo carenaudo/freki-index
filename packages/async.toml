@@ -1,0 +1,10 @@
+# Written by `freki publish`.
+name = "async"
+git = "https://github.com/carenaudo/freki-async"
+key = "d755e9471cadb9c533cdcf3e1e30dfdf4cc2421b121eaead288679dfd235cee9"
+
+[[release]]
+version = "0.1.0"
+commit = "0296ea0d4a3cdd6f8d23403190f13a3cbf262e9c"
+hash = "sha256:6a1acab4f0795cbc270f7604337e24589db45c0af745cc4b85d2d4978e80d687"
+signature = "c20cef1ae52512674e86fb92f8cdeb4985049841b068818f16149ac281db9fd79b1547ea5cb7c3c9655a0673176774efcc743dcddd56659d94a14ca07771db0d"
